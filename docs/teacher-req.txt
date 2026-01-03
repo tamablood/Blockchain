@@ -1,0 +1,9 @@
+Vous trouverez ci-dessous les propositions de sujets pour le projet d’audit de smart contracts.
+Vous pouvez choisir un sujet parmi les 5 sujets proposés.
+Vous avez également la possibilité de proposer vos propres failles de sécurité, tant que cela mène à un audit pertinent et bien justifié.
+L’audit peut être réalisé :
+uniquement en audit manuel, ou
+en intégrant des outils d’audit (analyse statique et/ou analyse dynamique).
+Toute amélioration, ajout d’outils ou approfondissement sera valorisé dans la note finale. La validation aura lieu 6 janvier 2026. 
+Un rapport détaillé est demandé, incluant des captures d’écran pour chaque étape.
+Une présentation du travail est également obligatoire pour la validation du projet.
